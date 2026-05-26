@@ -1,0 +1,21 @@
+{
+  "name": "@tuskmind/sdk",
+  "version": "0.1.0",
+  "description": "TuskMind SDK - Persistent memory for autonomous agents",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@mysten/sui.js": "^0.54.0",
+    "@mysten/walrus": "^0.1.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.2.0",
+    "typescript": "^5.5.0",
+    "vitest": "^1.6.0"
+  }
+}
